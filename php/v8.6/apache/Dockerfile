@@ -1,4 +1,4 @@
-FROM php:8.6-rc-apache
+FROM php:8.6-apache
 
 # install-php-extensions does not know PHP 8.6 yet: it has no Debian build deps
 # for mbstring (no longer compiled into php:8.6) and misses runtime libs for gd.

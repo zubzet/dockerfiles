@@ -10,8 +10,6 @@ Three variants per PHP version (8.0–8.6):
 | `8.X-apache` | `php:8.X-apache` + extensions + Composer + opinionated vhost | Web app containers (mod_php) |
 | `8.X-xdebug` | `8.X-apache` + Xdebug 3 | Local dev / debugging |
 
-> `8.6` is a pre-release: it tracks upstream `php:8.6-rc-*` (currently 8.6.0RC2) and switches to the stable base once PHP 8.6.0 ships.
-
 All images ship with the same set of PHP extensions:
 
 ```
